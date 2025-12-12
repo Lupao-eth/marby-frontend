@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Custom global styles for modern design */
+body {
+  font-family: 'Roboto', sans-serif;
+  font-feature-settings: "rlig" 1, "calt" 1;
+  overflow: hidden; /* Prevent scrolling for 100vh viewport */
+}
+
+/* Smooth transitions for all interactive elements */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: white;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #dc2626;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b91c1c;
+}
